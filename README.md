@@ -1,6 +1,6 @@
 <!-- Style 1: Neon Circuit -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00c6ff&height=220&section=header&text=Saleh%20Khaled&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Electrical%20Engineer%20%E2%80%A2%20IoT%20%26%20Embedded%20%E2%80%A2%20RF&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00c6ff&height=220&section=header&text=Saleh%20Khaled&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Electrical%20Engineer%20-%20IoT%20and%20Embedded%20-%20RF&descAlignY=58&descSize=18" width="100%"/>
 </p>
 
 <p align="center">
