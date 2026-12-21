@@ -1,6 +1,6 @@
 <!-- Style 3: Datasheet -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=slice&color=0:f7971e,100:ffd200&height=170&text=Saleh%20Khaled&fontSize=38&fontColor=1a1a1a&fontAlign=40&fontAlignY=42" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:f7971e,100:ffd200&height=140&text=Saleh%20Khaled&fontSize=46&fontColor=1a1a1a&desc=SK-2026%20Electrical%20Engineer&descAlignY=75&descSize=16" width="100%"/>
 </p>
 
 <h3 align="center">📄 DATASHEET · Electrical Engineer · Rev. 2026</h3>
