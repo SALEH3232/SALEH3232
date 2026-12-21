@@ -1,5 +1,5 @@
 <!-- Style 4: Aurora minimal -->
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:8E2DE2,100:4A00E0&height=230&text=Saleh%20Khaled&fontSize=60&fontColor=ffffff&stroke=ffffff&strokeWidth=1&desc=I%20build%20hardware%20that%20talks%20to%20the%20cloud&descSize=18&descAlignY=72&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:8E2DE2,100:4A00E0&height=230&text=Saleh%20Khaled&fontSize=60&fontColor=ffffff&desc=I%20build%20hardware%20that%20talks%20to%20the%20cloud&descSize=18&descAlignY=72" width="100%"/>
 
 <table>
 <tr>
