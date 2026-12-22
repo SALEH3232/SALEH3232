@@ -12,6 +12,7 @@ Studying **MS IoT @ KFUPM** and building **Sari**.
 
 <a href="mailto:saleh.khaled.510@gmail.com"><img src="https://img.shields.io/badge/Email-8E2DE2?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/saleh-khaled-a48b70276"><img src="https://img.shields.io/badge/LinkedIn-4A00E0?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://saleh-khaled-eng.github.io"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
 
 </td>
 <td width="40%" valign="top">
@@ -34,9 +35,11 @@ open_to_work: true
 
 <div align="center">
 
-| 🛩️ SUAS 2026 | 💡 Sari | 📡 77 GHz Antenna | 🔌 Smart Plug |
+| 📡 [77 GHz Antenna](https://saleh-khaled-eng.github.io/projects/antenna-77ghz-array/) | 🛩️ [SkyCheck](https://saleh-khaled-eng.github.io/projects/skycheck/) | 🏥 [MediRun](https://saleh-khaled-eng.github.io/projects/medirun/) | 🚦 [Smart Traffic](https://saleh-khaled-eng.github.io/projects/smart-traffic-esp32/) |
 |:-:|:-:|:-:|:-:|
-| 1st place, UAS competition | PCB + IoT link to dashboard | HFSS design, 12.08 dBi | ESP32 meter for a digital-twin |
+| 1x8 patch array, HFSS | Drone motor health check, ESP32 + ML | Hospital delivery car, PID + TinyML | Emergency-priority lights, FreeRTOS |
+
+<p align="center"><a href="https://saleh-khaled-eng.github.io"><b>See all projects →</b></a></p>
 
 </div>
 
