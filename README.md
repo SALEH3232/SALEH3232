@@ -46,7 +46,7 @@ open_to_work: true
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SALEH3232&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=8E2DE2&icon_color=8E2DE2&text_color=c9d1d9&count_private=true"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=saleh-khaled-eng&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=8E2DE2&icon_color=8E2DE2&text_color=c9d1d9&count_private=true"/>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4A00E0,100:8E2DE2&height=110&section=footer" width="100%"/>
