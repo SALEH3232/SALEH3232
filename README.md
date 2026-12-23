@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=blur&color=0:8E2DE2,100:00C6FF&height=230&text=Saleh%20Khaled&fontSize=60&fontColor=ffffff&desc=I%20build%20hardware%20that%20talks%20to%20the%20cloud&descSize=18&descAlignY=72" width="100%"/>
+<picture><img src="https://capsule-render.vercel.app/api?type=blur&color=0:8E2DE2,100:00C6FF&height=230&text=Saleh%20Khaled&fontSize=60&fontColor=ffffff&desc=I%20build%20hardware%20that%20talks%20to%20the%20cloud&descSize=18&descAlignY=72" width="100%" alt="Saleh Khaled. I build hardware that talks to the cloud"/></picture>
 
 <p align="center">
   <a href="https://saleh-khaled-eng.github.io"><img height="46" src="https://img.shields.io/badge/View%20my%20portfolio-saleh--khaled--eng.github.io-00C6FF?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=8E2DE2" alt="View my portfolio: saleh-khaled-eng.github.io"/></a>
